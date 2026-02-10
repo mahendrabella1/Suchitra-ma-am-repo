@@ -18,19 +18,25 @@ export const Header = () => {
   }, []);
 
   const navigation = [
-  { name: 'Home', path: '/' },
-  {
-    name: 'Services',
-    path: '/services',
-    dropdown: [
-    { name: 'Executive Leadership', path: '/services/executive-leadership' },
-    { name: 'Career Transition', path: '/services/career-transition' },
-    { name: 'Personal Development', path: '/services/personal-development' }]
-
-  },
-  { name: 'About', path: '/about' },
-  { name: 'Blog', path: '/blog' },
-  { name: 'Contact', path: '/contact' }];
+    { name: 'Home', path: '/' },
+    { 
+      name: 'Services', 
+      path: '/services',
+      dropdown: [
+        { name: 'Executive Leadership', path: '/services/executive-leadership' },
+        { name: 'Stress Management & Resilience', path: '/services/stress-management' },
+        { name: 'Executive Presence & Influence', path: '/services/leadership-presence' },
+        { name: 'High-Performance Team Coaching', path: '/services/team-performance' },
+        { name: 'Executive Communication Mastery', path: '/services/executive-communication' },
+        { name: 'Career Transition & Growth', path: '/services/career-transition' },
+        { name: 'Personal Development', path: '/services/personal-development' },
+        { name: 'Change Management', path: '/services/change-management' }
+      ]
+    },
+    { name: 'About', path: '/about' },
+    { name: 'Blog', path: '/blog' },
+    { name: 'Contact', path: '/contact' }
+  ];
 
 
   return (
