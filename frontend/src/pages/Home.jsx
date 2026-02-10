@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Star, Target, TrendingUp, Sparkles, Users, Mountain, Briefcase } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Star, Target, TrendingUp, Sparkles, Users, Mountain, Briefcase, Heart, Crown, MessageSquare, Repeat } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
 import { Avatar, AvatarImage, AvatarFallback } from '../components/ui/avatar';
@@ -13,7 +13,11 @@ const iconMap = {
   Sparkles: Sparkles,
   Users: Users,
   Mountain: Mountain,
-  Briefcase: Briefcase
+  Briefcase: Briefcase,
+  Heart: Heart,
+  Crown: Crown,
+  MessageSquare: MessageSquare,
+  Repeat: Repeat
 };
 
 export const Home = () => {
