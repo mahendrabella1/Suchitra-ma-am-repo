@@ -330,6 +330,51 @@ export const services = [
       "Sustainable wellness habits that stick",
       "Authentic confidence and inner peace"
     ]
+  },
+  {
+    id: "change-management",
+    slug: "change-management",
+    icon: "Repeat",
+    title: "Change Management & Organizational Transformation",
+    shortDescription: "Lead successful organizational change with confidence, clarity, and stakeholder buy-in at every level.",
+    fullDescription: "Navigate complex organizational transformations, mergers, restructures, or cultural shifts with strategic leadership coaching. Develop the skills to manage resistance, build coalitions, and drive sustainable change.",
+    benefits: [
+      "Lead change initiatives with strategic clarity and confidence",
+      "Build stakeholder alignment and overcome resistance",
+      "Communicate change vision that inspires action",
+      "Manage your own stress during turbulent transitions",
+      "Create sustainable change that sticks beyond the initiative"
+    ],
+    idealFor: [
+      "Leaders managing organizational restructures or mergers",
+      "Change agents driving cultural transformation",
+      "Executives navigating rapid growth or downsizing",
+      "Leaders implementing new systems or processes"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Change Assessment",
+        description: "Analyze the scope, stakeholders, risks, and opportunities of your change initiative to create a strategic roadmap."
+      },
+      {
+        step: 2,
+        title: "Leadership Activation",
+        description: "Develop your change leadership skills including stakeholder management, communication strategy, and resistance navigation."
+      },
+      {
+        step: 3,
+        title: "Execution Support",
+        description: "Receive ongoing coaching through critical milestones, addressing challenges and optimizing your approach in real-time."
+      }
+    ],
+    outcomes: [
+      "Successful delivery of change initiatives on time and on target",
+      "High stakeholder engagement and minimal resistance",
+      "Enhanced reputation as an effective change leader",
+      "Sustainable organizational transformation",
+      "Personal resilience and confidence through uncertainty"
+    ]
   }
 ];
 
@@ -488,6 +533,36 @@ export const blogPosts = [
     readTime: "7 min read",
     publishedDate: "2024-12-05",
     image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+  },
+  {
+    id: 7,
+    slug: "building-psychological-safety-teams",
+    title: "Building Psychological Safety: The Foundation of High-Performance Teams",
+    excerpt: "Learn how to create an environment where team members feel safe to take risks, share ideas, and perform at their best without fear of judgment.",
+    category: "Team Leadership",
+    readTime: "8 min read",
+    publishedDate: "2024-11-28",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+  },
+  {
+    id: 8,
+    slug: "executive-presence-authenticity",
+    title: "Executive Presence Without Losing Your Authenticity",
+    excerpt: "Discover how to develop commanding executive presence while staying true to your authentic self—no need to become someone you're not.",
+    category: "Leadership Development",
+    readTime: "7 min read",
+    publishedDate: "2024-11-20",
+    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80"
+  },
+  {
+    id: 9,
+    slug: "neuroscience-of-leadership",
+    title: "The Neuroscience of Leadership: How Your Brain Shapes Your Success",
+    excerpt: "Explore the fascinating connection between brain science and leadership effectiveness, and learn practical techniques to rewire your brain for peak performance.",
+    category: "Performance",
+    readTime: "9 min read",
+    publishedDate: "2024-11-12",
+    image: "https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80"
   }
 ];
 
