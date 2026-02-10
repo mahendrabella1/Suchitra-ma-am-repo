@@ -1,0 +1,369 @@
+// Mock data for CoachPer Executive Coaching Website
+
+export const contactInfo = {
+  email: "contact@coachper.com",
+  phone: "+91 89777 06044",
+  whatsapp: "919189777060443",
+  address: "Professional Coaching Services"
+};
+
+export const heroContent = {
+  tagline: "Executive Performance & Resilience Coaching",
+  headline: "Transform Pressure Into Peak Performance",
+  subheadline: "The High-Impact Leadership System™ for mid-to-senior leaders who refuse to let stress define their success",
+  cta: "Book Your Discovery Call",
+  secondaryCta: "Explore Services"
+};
+
+export const services = [
+  {
+    id: "executive-leadership",
+    slug: "executive-leadership",
+    icon: "Target",
+    title: "Executive Leadership Coaching",
+    shortDescription: "Cultivate emotionally intelligent, authentic leadership that drives long-term impact and aligns with your core values.",
+    fullDescription: "Transform from a stressed, reactive leader into a high-impact executive who makes clear decisions under pressure. Our proven system helps you regain clarity, confidence, and influence—even in the most demanding situations.",
+    benefits: [
+      "Master emotional regulation under high-pressure situations",
+      "Make decisive, confident decisions that inspire team trust",
+      "Regain credibility with senior management and stakeholders",
+      "Break free from mental overload and chronic stress patterns",
+      "Develop sustainable resilience that compounds over time"
+    ],
+    idealFor: [
+      "Directors and VPs experiencing performance stagnation",
+      "Executives facing increased pressure and responsibility",
+      "Leaders struggling with decision paralysis and overwhelm",
+      "Senior managers rebuilding credibility and influence"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Awareness Reset",
+        description: "Identify hidden stress loops, mental overload patterns, and leadership blindspots that sabotage your performance."
+      },
+      {
+        step: 2,
+        title: "Emotional Recalibration",
+        description: "Release chronic tension, regulate emotions effectively, and regain the inner stability that defines great leaders."
+      },
+      {
+        step: 3,
+        title: "Performance Integration",
+        description: "Install a sustainable, repeatable system for clarity, confidence, and influence that works even under intense pressure."
+      }
+    ],
+    outcomes: [
+      "Clear, confident decision-making in high-stakes situations",
+      "Restored credibility and trust with teams and leadership",
+      "Sustainable energy management without burnout",
+      "Enhanced emotional intelligence and self-awareness",
+      "Measurable improvement in team engagement and performance"
+    ]
+  },
+  {
+    id: "career-transition",
+    slug: "career-transition",
+    icon: "TrendingUp",
+    title: "Career Transition & Growth",
+    shortDescription: "Navigate career pivots, promotions, and transitions with clarity, confidence, and strategic positioning.",
+    fullDescription: "Whether you're stepping into a new leadership role, pivoting industries, or preparing for your next big move, gain the strategic clarity and emotional resilience to transition successfully without sacrificing your wellbeing.",
+    benefits: [
+      "Clarify your authentic career vision and values alignment",
+      "Navigate organizational politics and stakeholder expectations",
+      "Build a powerful personal brand and executive presence",
+      "Develop strategic networking and influence strategies",
+      "Create a sustainable transition plan with clear milestones"
+    ],
+    idealFor: [
+      "Professionals stepping into first-time leadership roles",
+      "Executives considering industry or function pivots",
+      "Leaders preparing for C-suite transitions",
+      "High-performers feeling stuck or undervalued"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Career Clarity Assessment",
+        description: "Discover your core values, strengths, and vision for meaningful career progression aligned with your life goals."
+      },
+      {
+        step: 2,
+        title: "Strategic Positioning",
+        description: "Develop your executive brand, communication style, and influence strategy for your target role or industry."
+      },
+      {
+        step: 3,
+        title: "Transition Execution",
+        description: "Execute your career move with confidence, manage stakeholder relationships, and establish credibility quickly."
+      }
+    ],
+    outcomes: [
+      "Crystal-clear career direction aligned with your values",
+      "Confident executive presence and communication style",
+      "Strategic network and mentor relationships established",
+      "Successful navigation of career transition challenges",
+      "Accelerated credibility-building in new roles"
+    ]
+  },
+  {
+    id: "personal-development",
+    slug: "personal-development",
+    icon: "Sparkles",
+    title: "Holistic Personal Development",
+    shortDescription: "Achieve lasting confidence, clarity, and conscious living through integrated mind-body coaching.",
+    fullDescription: "Break free from procrastination, self-sabotage, and limiting patterns that hold you back. Experience a holistic approach that addresses both mental and physical wellbeing for sustainable personal transformation.",
+    benefits: [
+      "Overcome procrastination and self-sabotaging behaviors",
+      "Build unshakeable confidence and self-trust",
+      "Develop emotional resilience and stress management skills",
+      "Create sustainable health and wellness habits",
+      "Align your daily actions with your deeper purpose"
+    ],
+    idealFor: [
+      "High-achievers seeking work-life integration",
+      "Professionals experiencing burnout or chronic stress",
+      "Leaders wanting to show up as their best selves",
+      "Individuals ready for deep personal transformation"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Self-Discovery & Assessment",
+        description: "Uncover the root causes of limiting patterns, explore your core values, and define your vision for fulfillment."
+      },
+      {
+        step: 2,
+        title: "Behavioral Reprogramming",
+        description: "Replace self-sabotaging habits with empowering routines that support your mental, emotional, and physical wellbeing."
+      },
+      {
+        step: 3,
+        title: "Integration & Sustainability",
+        description: "Embed new patterns into your lifestyle with accountability, support, and tools for long-term success."
+      }
+    ],
+    outcomes: [
+      "Consistent energy and motivation throughout the day",
+      "Improved work-life balance and personal relationships",
+      "Greater self-awareness and emotional intelligence",
+      "Sustainable wellness habits that stick",
+      "Authentic confidence and inner peace"
+    ]
+  }
+];
+
+export const additionalServices = [
+  {
+    icon: "Users",
+    title: "Team Development",
+    description: "Strengthen trust, accountability, and strategic alignment to enhance collaboration, productivity, and workplace culture."
+  },
+  {
+    icon: "Mountain",
+    title: "Team Retreats",
+    description: "Build deeper connections and shared purpose through immersive, purpose-driven team retreats that inspire clarity and collective growth."
+  },
+  {
+    icon: "Briefcase",
+    title: "Leadership Workshops",
+    description: "Equip your leadership teams with practical resilience tools and high-impact strategies through engaging, results-focused workshops."
+  }
+];
+
+export const aboutContent = {
+  name: "Sudha Suchitra Reddy",
+  title: "Executive Performance & Resilience Coach",
+  tagline: "The Executive Performance Mechanic – Helping Leaders Perform at Their Peak Under Pressure",
+  experience: "20+ Years",
+  clientsHelped: "100+",
+  bio: [
+    "I work with mid-to-senior leaders who are brilliant at their jobs but find themselves underperforming due to stress, mental overload, and emotional exhaustion. If you've ever felt like you're losing your edge, struggling to make clear decisions, or watching your credibility slip—you're not alone.",
+    "My High-Impact Leadership System™ isn't about motivation or quick fixes. It's about rebuilding your foundation using neuroscience, emotional regulation, and leadership performance science. I help you convert pressure into peak performance, sustainably.",
+    "With over 20 years of experience coaching executives, directors, and founders across industries, I specialize in one thing: helping high-performing leaders regain clarity, confidence, and influence when it matters most."
+  ],
+  credentials: [
+    "Certified Executive Coach with 20+ years experience",
+    "Specialist in High-Pressure Leadership Performance",
+    "Expert in Neuroscience-Based Resilience Training",
+    "Former Agile Coach with Enterprise Leadership Experience",
+    "Trained in Emotional Intelligence & Performance Psychology"
+  ],
+  approach: {
+    title: "The High-Impact Leadership System™",
+    description: "A proven 3-step methodology that transforms stress-driven performance decline into sustainable peak performance.",
+    steps: [
+      {
+        number: 1,
+        title: "Awareness Reset",
+        description: "Identify the hidden stress loops, mental overload patterns, and leadership blindspots sabotaging your performance."
+      },
+      {
+        number: 2,
+        title: "Emotional Recalibration",
+        description: "Release chronic tension, regulate your emotions, and regain the inner stability that defines great leaders."
+      },
+      {
+        number: 3,
+        title: "Performance Integration",
+        description: "Install a sustainable, repeatable system for clarity, confidence, and influence that works under any pressure."
+      }
+    ]
+  },
+  philosophy: "Top 1% leaders don't rely on motivation—they have a resilience system. My mission is to help you build yours."
+};
+
+export const testimonials = [
+  {
+    id: 1,
+    name: "Tony Jaskowick",
+    role: "Staff Agile Project Manager | MBA, PMP, CSP-SM, SPC, RTE",
+    image: "https://orangered-mantis-358234.hostingersite.com/wp-content/uploads/2026/02/Tony-Jaskowick.jpg",
+    text: "Sudha stepped in as a coach in order to help me sort out some decisions I needed to make. She did an incredible job, was very friendly and approachable, and extremely professional. I would absolutely recommend her to anyone that needs some coaching assistance!",
+    rating: 5
+  },
+  {
+    id: 2,
+    name: "Sunilraj Sudhakar",
+    role: "Product Coach | Enterprise Agile Coach (SPC 6 | KMP | PSM 1® | Prince 2 Agile Foundation®)",
+    image: "https://orangered-mantis-358234.hostingersite.com/wp-content/uploads/2026/02/Sunilraj-Sudhakar.jpg",
+    text: "Sudha is a skillful Agile Coach with great knowledge on flavors of agility. Extensive knowledge on end to end from Idea to Cash makes her more convenient enough to talk to different stakeholders. Her skill on 'Asking Powerful Questions' gets her the clear view of the happenings and crafting solutions.",
+    rating: 5
+  },
+  {
+    id: 3,
+    name: "Ron Holliday",
+    role: "Enterprise Agile Coach - Retired",
+    image: "https://orangered-mantis-358234.hostingersite.com/wp-content/uploads/2026/02/Ron-Holliday.jpg",
+    text: "Sudha is an excellent coach with great listening skills, extensive knowledge and resources to help individuals identify their talents and develop their personal, leadership, relationship and/or life skills. She has sound critical thinking and problem-solving skills and is a go-to person for coaching practices.",
+    rating: 5
+  },
+  {
+    id: 4,
+    name: "Reinhard Sebastian Tromm",
+    role: "Enterprise Leader",
+    image: "https://orangered-mantis-358234.hostingersite.com/wp-content/uploads/2026/02/Reinhard-Sebastian-Tromm.jpg",
+    text: "If you want to take your career to the next level, you should talk to Sudha. Sudha is an outstanding coach. She just always asks the right questions and leads the sessions in a professional and goal-oriented way.",
+    rating: 5
+  }
+];
+
+export const blogPosts = [
+  {
+    id: 1,
+    slug: "from-burnout-to-breakthrough",
+    title: "From Burnout to Breakthrough: The Resilience System Every Leader Needs",
+    excerpt: "Discover why traditional stress management fails and how top-performing leaders build sustainable resilience that converts pressure into peak performance.",
+    category: "Leadership",
+    readTime: "7 min read",
+    publishedDate: "2025-01-15",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"
+  },
+  {
+    id: 2,
+    slug: "decision-fatigue-executive",
+    title: "Decision Fatigue: The Silent Killer of Executive Performance",
+    excerpt: "Learn how mental overload sabotages your decision-making and the neuroscience-backed strategies to reclaim clarity and confidence.",
+    category: "Performance",
+    readTime: "6 min read",
+    publishedDate: "2025-01-08",
+    image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    id: 3,
+    slug: "emotional-intelligence-leadership",
+    title: "Why Emotional Intelligence Is Your Most Valuable Leadership Asset",
+    excerpt: "Explore how emotional regulation separates good leaders from great ones—and how to develop this critical skill under pressure.",
+    category: "Leadership Development",
+    readTime: "8 min read",
+    publishedDate: "2024-12-28",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
+  },
+  {
+    id: 4,
+    slug: "career-transition-executives",
+    title: "Navigating Career Transitions: A Strategic Guide for Senior Leaders",
+    excerpt: "Master the art of career pivots, promotions, and role transitions without sacrificing your wellbeing or credibility.",
+    category: "Career Growth",
+    readTime: "9 min read",
+    publishedDate: "2024-12-20",
+    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80"
+  },
+  {
+    id: 5,
+    slug: "high-impact-leadership-system",
+    title: "The High-Impact Leadership System™: How It Works",
+    excerpt: "An inside look at the proven 3-step methodology that helps stressed executives regain clarity, confidence, and influence.",
+    category: "Methodology",
+    readTime: "10 min read",
+    publishedDate: "2024-12-12",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80"
+  },
+  {
+    id: 6,
+    slug: "work-life-integration",
+    title: "Work-Life Integration: Beyond Balance for High-Performing Leaders",
+    excerpt: "Forget work-life balance. Learn how successful executives create sustainable integration that honors both ambition and wellbeing.",
+    category: "Wellbeing",
+    readTime: "7 min read",
+    publishedDate: "2024-12-05",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+  }
+];
+
+export const stats = [
+  { number: "20+", label: "Years of Experience" },
+  { number: "100+", label: "Leaders Transformed" },
+  { number: "95%", label: "Client Success Rate" },
+  { number: "4.9", label: "Average Rating" }
+];
+
+export const faqs = [
+  {
+    question: "How is your coaching different from traditional executive coaching?",
+    answer: "The High-Impact Leadership System™ specifically addresses stress-driven performance decline using neuroscience, emotional regulation, and leadership performance science. Unlike generic coaching, I focus on converting pressure into sustainable peak performance—not just motivation or mindset shifts."
+  },
+  {
+    question: "Who is your ideal coaching client?",
+    answer: "I work with mid-to-senior leaders (Managers, Directors, VPs, Founders) aged 35-52 who are experiencing performance stagnation due to stress and mental overload. If you're brilliant at your job but find yourself underperforming, losing clarity, or struggling with decisions under pressure—you're in the right place."
+  },
+  {
+    question: "What results can I expect from coaching?",
+    answer: "Clients typically experience: clearer, more confident decision-making; restored credibility with teams and leadership; improved emotional regulation under pressure; sustainable energy management without burnout; and measurable improvements in team engagement and performance."
+  },
+  {
+    question: "How long does the coaching process take?",
+    answer: "The High-Impact Leadership System™ is typically delivered over 3-6 months, depending on your specific goals and challenges. We start with an intensive awareness phase, followed by emotional recalibration, and conclude with performance integration to ensure sustainable results."
+  },
+  {
+    question: "Do you offer team coaching or just individual coaching?",
+    answer: "I offer both individual executive coaching and team development programs, including leadership team workshops and immersive team retreats designed to strengthen trust, accountability, and strategic alignment."
+  },
+  {
+    question: "What's the investment for coaching?",
+    answer: "Coaching investment varies based on program structure and your specific needs. Book a complimentary discovery call to discuss your situation, and I'll provide a customized proposal aligned with your goals and budget."
+  }
+];
+
+export const quickWins = [
+  {
+    icon: "CheckCircle2",
+    title: "30-Day Clarity Boost",
+    description: "Gain immediate tools to reduce decision fatigue and mental overload"
+  },
+  {
+    icon: "Brain",
+    title: "Stress Loop Identification",
+    description: "Discover the hidden patterns sabotaging your performance"
+  },
+  {
+    icon: "Shield",
+    title: "Emotional Regulation Toolkit",
+    description: "Master techniques to stay composed in high-pressure situations"
+  },
+  {
+    icon: "Target",
+    title: "Leadership Presence Framework",
+    description: "Rebuild credibility and influence with teams and stakeholders"
+  }
+];
