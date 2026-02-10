@@ -149,7 +149,7 @@ export const Home = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
             {services.map((service, index) => {
               const IconComponent = iconMap[service.icon] || Target;
               return (
@@ -157,18 +157,19 @@ export const Home = () => {
                   key={service.id} 
                   className="border-2 border-gray-100 hover:border-[#D4AF37] hover:shadow-2xl transition-all duration-300 group overflow-hidden"
                 >
-                  <CardContent className="p-8">
-                    <div className="w-16 h-16 bg-gradient-to-br from-[#D4AF37] to-[#B8860B] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                      <IconComponent className="w-8 h-8 text-white" />
+                  <CardContent className="p-6">
+                    <div className="w-14 h-14 bg-gradient-to-br from-[#D4AF37] to-[#B8860B] rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                      <IconComponent className="w-7 h-7 text-white" />
                     </div>
                     
-                    <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
-                    <p className="text-gray-600 mb-6 leading-relaxed">{service.shortDescription}</p>
+                    <h3 className="text-lg font-bold text-gray-900 mb-3 line-clamp-2">{service.title}</h3>
+                    <p className="text-gray-600 mb-4 leading-relaxed text-sm line-clamp-3">{service.shortDescription}</p>
                     
                     <Link to={`/services/${service.slug}`}>
                       <Button 
                         variant="ghost" 
-                        className="text-[#B8860B] hover:text-[#9A7509] hover:bg-[#FFF8E7] group-hover:translate-x-2 transition-all duration-300"
+                        size="sm"
+                        className="text-[#B8860B] hover:text-[#9A7509] hover:bg-[#FFF8E7] group-hover:translate-x-2 transition-all duration-300 p-0 h-auto"
                       >
                         Learn More
                         <ArrowRight className="ml-2 w-4 h-4" />
