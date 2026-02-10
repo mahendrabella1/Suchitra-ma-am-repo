@@ -9,6 +9,9 @@ export const Footer = () => {
   const footerLinks = {
     services: [
       { name: 'Executive Leadership', path: '/services/executive-leadership' },
+      { name: 'Stress Management', path: '/services/stress-management' },
+      { name: 'Executive Presence', path: '/services/leadership-presence' },
+      { name: 'Team Coaching', path: '/services/team-performance' },
       { name: 'Career Transition', path: '/services/career-transition' },
       { name: 'Personal Development', path: '/services/personal-development' }
     ],
