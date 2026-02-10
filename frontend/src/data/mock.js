@@ -3,7 +3,7 @@
 export const contactInfo = {
   email: "contact@coachper.com",
   phone: "+91 89777 06044",
-  whatsapp: "919189777060443",
+  whatsapp: "918977706044",
   address: "Professional Coaching Services"
 };
 
@@ -59,6 +59,186 @@ export const services = [
       "Sustainable energy management without burnout",
       "Enhanced emotional intelligence and self-awareness",
       "Measurable improvement in team engagement and performance"
+    ]
+  },
+  {
+    id: "stress-management",
+    slug: "stress-management",
+    icon: "Heart",
+    title: "Stress Management & Resilience Building",
+    shortDescription: "Build unshakeable resilience and transform stress into your competitive advantage through science-backed techniques.",
+    fullDescription: "Stop letting stress control your performance. Learn to harness pressure as fuel for peak performance with proven neuroscience-based resilience strategies designed for high-stakes leadership roles.",
+    benefits: [
+      "Convert chronic stress into sustainable high performance",
+      "Develop mental toughness without compromising wellbeing",
+      "Master rapid stress recovery techniques for demanding schedules",
+      "Build resilience that protects against future burnout",
+      "Improve sleep quality and overall health markers"
+    ],
+    idealFor: [
+      "Leaders experiencing chronic stress and exhaustion",
+      "Executives recovering from or preventing burnout",
+      "High-performers managing multiple responsibilities",
+      "Leaders seeking sustainable performance strategies"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Stress Assessment",
+        description: "Identify your unique stress triggers, response patterns, and physiological impact to create a personalized intervention plan."
+      },
+      {
+        step: 2,
+        title: "Resilience Training",
+        description: "Build your stress tolerance through evidence-based techniques including breathwork, cognitive reframing, and somatic practices."
+      },
+      {
+        step: 3,
+        title: "Performance Optimization",
+        description: "Integrate resilience practices into your daily routine for sustained energy, clarity, and peak performance under pressure."
+      }
+    ],
+    outcomes: [
+      "50%+ reduction in perceived stress levels",
+      "Improved emotional regulation and composure",
+      "Enhanced energy and mental clarity throughout the day",
+      "Better sleep quality and physical health markers",
+      "Sustainable high performance without burnout"
+    ]
+  },
+  {
+    id: "leadership-presence",
+    slug: "leadership-presence",
+    icon: "Crown",
+    title: "Executive Presence & Influence",
+    shortDescription: "Command respect and inspire confidence with authentic executive presence that amplifies your influence across the organization.",
+    fullDescription: "Develop the gravitas, communication skills, and personal brand that distinguish top executives. Learn to project authority, build trust, and influence stakeholders at every level with authenticity and impact.",
+    benefits: [
+      "Project confident executive presence in high-stakes situations",
+      "Master persuasive communication and storytelling",
+      "Build your personal brand as a thought leader",
+      "Enhance your ability to influence senior stakeholders",
+      "Navigate organizational politics with strategic finesse"
+    ],
+    idealFor: [
+      "Leaders preparing for C-suite transitions",
+      "Executives seeking to amplify their influence",
+      "New senior leaders establishing credibility",
+      "Technical experts developing executive communication"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Presence Audit",
+        description: "Assess your current executive presence, communication style, and stakeholder perception to identify growth opportunities."
+      },
+      {
+        step: 2,
+        title: "Brand Development",
+        description: "Define and refine your unique leadership brand, voice, and signature style that commands attention and respect."
+      },
+      {
+        step: 3,
+        title: "Influence Mastery",
+        description: "Practice advanced communication techniques, strategic positioning, and stakeholder engagement for maximum impact."
+      }
+    ],
+    outcomes: [
+      "Commanding presence in executive meetings and presentations",
+      "Enhanced ability to influence C-suite and board members",
+      "Stronger personal brand and professional reputation",
+      "Improved stakeholder relationships and trust",
+      "Greater visibility and recognition for your contributions"
+    ]
+  },
+  {
+    id: "team-performance",
+    slug: "team-performance",
+    icon: "Users",
+    title: "High-Performance Team Coaching",
+    shortDescription: "Transform your team into a cohesive, high-performing unit that consistently delivers exceptional results.",
+    fullDescription: "Build psychological safety, strategic alignment, and accountability systems that unlock your team's full potential. Address dysfunction, improve collaboration, and create a culture of excellence.",
+    benefits: [
+      "Improve team collaboration and communication",
+      "Build psychological safety and trust",
+      "Address team dysfunction and conflicts effectively",
+      "Create clear accountability and performance systems",
+      "Develop future leaders within your team"
+    ],
+    idealFor: [
+      "Leaders managing underperforming teams",
+      "New executives inheriting established teams",
+      "Organizations navigating change or growth",
+      "Leaders building high-performance cultures"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Team Assessment",
+        description: "Conduct comprehensive team diagnostics to identify strengths, gaps, dynamics, and opportunities for improvement."
+      },
+      {
+        step: 2,
+        title: "Intervention Design",
+        description: "Create customized team development plan addressing specific challenges like communication, trust, or alignment issues."
+      },
+      {
+        step: 3,
+        title: "Performance Activation",
+        description: "Facilitate team workshops, coaching sessions, and accountability structures to embed lasting behavioral change."
+      }
+    ],
+    outcomes: [
+      "30%+ improvement in team productivity metrics",
+      "Higher employee engagement and retention",
+      "Faster decision-making and execution",
+      "Reduced conflicts and improved collaboration",
+      "Stronger culture of accountability and excellence"
+    ]
+  },
+  {
+    id: "executive-communication",
+    slug: "executive-communication",
+    icon: "MessageSquare",
+    title: "Executive Communication Mastery",
+    shortDescription: "Master high-impact communication that inspires action, builds alignment, and establishes you as a visionary leader.",
+    fullDescription: "Learn to communicate with clarity, conviction, and charisma in every situation—from board presentations to difficult conversations. Develop the communication skills that separate good leaders from great ones.",
+    benefits: [
+      "Deliver compelling presentations that inspire action",
+      "Navigate difficult conversations with confidence",
+      "Communicate vision and strategy with clarity",
+      "Master executive-level storytelling techniques",
+      "Build consensus across diverse stakeholders"
+    ],
+    idealFor: [
+      "Executives preparing for board presentations",
+      "Leaders struggling with executive communication",
+      "Technical experts transitioning to leadership",
+      "Anyone seeking to amplify their message impact"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Communication Assessment",
+        description: "Evaluate your current communication style, strengths, and areas for development through video analysis and feedback."
+      },
+      {
+        step: 2,
+        title: "Skills Development",
+        description: "Master executive communication frameworks including storytelling, persuasion, and high-stakes conversation techniques."
+      },
+      {
+        step: 3,
+        title: "Real-World Application",
+        description: "Practice and refine your skills through simulated scenarios, presentation coaching, and live feedback sessions."
+      }
+    ],
+    outcomes: [
+      "Confident delivery in high-stakes presentations",
+      "Ability to influence and persuade diverse audiences",
+      "Mastery of difficult conversations and negotiations",
+      "Clear, compelling communication of vision and strategy",
+      "Enhanced reputation as an inspirational communicator"
     ]
   },
   {
