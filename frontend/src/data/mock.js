@@ -2,8 +2,8 @@
 
 export const contactInfo = {
   email: "contact@coachper.com",
-  phone: "+91 89777 06044",
-  whatsapp: "918977706044",
+  phone: "+91 89777 60443",
+  whatsapp: "918977760443",
   address: "Professional Coaching Services"
 };
 
